@@ -1,0 +1,38 @@
+learning html 2025-8-25 <!DOCTYPE html>
+http://flexboxfroggy.com/  https://www.w3school.com.cn/html/html_paragraphs.asp
+<html></html>
+<body></body>      <body bgcolor='pink'>
+<h>xxx</h> h1-h6      <hr/> 水平线       <h1 align="center">xxx</h1> xxx居中
+<p>xxx</p>
+<br/> 插入空行
+<a href="http://www.xxx.com">xxx</a> 超链接
+<img scr="xxx.jpg" width="100" height="200" /> 插入图片
+<table>
+<!-- xxx --> 注释
+style="background-color:xxx" "font-family:xxx" "font-size:xxx" "color:xxx" 属性 <body style=""></body>
+style="text-align:center"
+<b>	定义粗体文本。
+<big>	定义大号字。
+<em>	定义着重文字。
+<i>	定义斜体字。
+<small>	定义小号字。
+<strong>	定义加重语气。
+<sub>	定义下标字。
+<sup>	定义上标字。
+<ins>	定义插入字。
+<del>	定义删除字。
+<pre> 预格式，可以保留多空格和换行
+<code>	定义计算机代码。
+<kbd>	定义键盘码。
+<samp>	定义计算机代码样本。
+<tt>	定义打字机代码。
+<var>	定义变量。
+<abbr>	定义缩写。 <abbr title="XXX">xxx</abbr>
+<acronym>	定义首字母缩写。
+<address>	定义地址。 都显示为斜体，一般每行跟<br/>
+<bdo>	定义文字方向。 <bdo dir="rtl">Here is some Hebrew text</bdo> 左右反写
+<blockquote>	定义长的引用。（自带格式）
+<q>	定义短的引用语。（自带双引号）
+<cite>	定义引用、引证。
+<dfn>	定义一个定义项目。  <dfn title="XXX">xxx</dfn>   <dfn> <abbr title="XXX">xxx</abbr></dfn>
+
